@@ -1,0 +1,6 @@
+# Upload files
+uploads/*
+!uploads/.htaccess
+
+# Logs
+*.log
