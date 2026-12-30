@@ -39,6 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - CloudShare</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
@@ -102,12 +103,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <div class="relative w-full max-w-md">
         <!-- Logo -->
         <div class="text-center mb-8">
-            <div class="float-anim inline-flex mb-4">
-                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-xl shadow-brand-500/30">
-                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999A5 5 0 1010 19H6a3 3 0 01-3-3z"/></svg>
-                </div>
-            </div>
-            <h1 class="text-2xl font-extrabold text-gray-900 tracking-tight">CloudShare</h1>
+            <img src="assets/logo.png" alt="CloudShare" class="float-anim mx-auto mb-2 w-72 max-w-full h-auto">
             <p class="text-sm text-gray-400 mt-1 font-medium">Masuk ke akun Anda</p>
         </div>
 

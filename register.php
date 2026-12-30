@@ -53,6 +53,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register - CloudShare</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
@@ -105,11 +106,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <div class="relative w-full max-w-md">
         <div class="text-center mb-8">
-            <div class="float-anim inline-flex mb-4">
-                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-xl shadow-brand-500/30">
-                    <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M18 9v3m0 0v3m0-3h3m-3 0h-3m-2-5a4 4 0 11-8 0 4 4 0 018 0zM3 20a6 6 0 0112 0v1H3v-1z"/></svg>
-                </div>
-            </div>
+            <img src="assets/logo.png" alt="CloudShare" class="mx-auto mb-3 w-64 max-w-full h-auto">
             <h1 class="text-2xl font-extrabold text-gray-900 tracking-tight">Buat Akun Baru</h1>
             <p class="text-sm text-gray-400 mt-1 font-medium">Daftar untuk mulai mengelola file</p>
         </div>
