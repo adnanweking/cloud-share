@@ -90,7 +90,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet" href="assets/premium.css">
     <meta name="theme-color" content="#6366f1">
 </head>
-<body class="bg-mesh min-h-screen flex items-center justify-center p-4 antialiased">
+<body class="auth-page bg-mesh min-h-screen flex items-center justify-center p-4 antialiased">
 
     <!-- Decorative floating shapes -->
     <div class="fixed inset-0 overflow-hidden pointer-events-none">
@@ -171,5 +171,12 @@ function togglePass() {
 }
 </script>
 
+<button type="button" id="theme-toggle" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">🌙</button>
+<script>
+(function(){var t=localStorage.getItem('cs-theme');if(t==='light')document.documentElement.classList.add('light');
+var b=document.getElementById('theme-toggle');
+function icon(){b.textContent=document.documentElement.classList.contains('light')?'☀️':'🌙';}
+icon();b.addEventListener('click',function(){var l=document.documentElement.classList.toggle('light');localStorage.setItem('cs-theme',l?'light':'dark');icon();});})();
+</script>
 </body>
 </html>

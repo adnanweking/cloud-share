@@ -95,7 +95,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet" href="assets/premium.css">
     <meta name="theme-color" content="#6366f1">
 </head>
-<body class="bg-mesh min-h-screen flex items-center justify-center p-4 antialiased">
+<body class="auth-page bg-mesh min-h-screen flex items-center justify-center p-4 antialiased">
 
     <div class="fixed inset-0 overflow-hidden pointer-events-none">
         <div class="absolute -top-20 -left-20 w-64 h-64 rounded-full bg-brand-200/20 blur-3xl float-anim"></div>
@@ -188,5 +188,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </p>
     </div>
 
+<button type="button" id="theme-toggle" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang">🌙</button>
+<script>
+(function(){var t=localStorage.getItem('cs-theme');if(t==='light')document.documentElement.classList.add('light');
+var b=document.getElementById('theme-toggle');
+function icon(){b.textContent=document.documentElement.classList.contains('light')?'☀️':'🌙';}
+icon();b.addEventListener('click',function(){var l=document.documentElement.classList.toggle('light');localStorage.setItem('cs-theme',l?'light':'dark');icon();});})();
+</script>
 </body>
 </html>
