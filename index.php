@@ -213,29 +213,44 @@ $username = htmlspecialchars($_SESSION['username']);
         </div>
     </div>
 
-    <!-- UPLOAD AREA -->
-    <div class="glass-strong rounded-2xl border border-white/60 shadow-sm overflow-hidden">
-        <div class="px-5 pt-5 pb-3 flex items-center gap-2">
-            <i data-lucide="upload-cloud" class="w-4.5 h-4.5 text-brand-400" style="width:18px;height:18px"></i>
-            <h2 class="text-sm font-bold text-gray-700">Upload File</h2>
+    <!-- UPLOAD AREA — Dark Modern -->
+    <div class="upload-panel rounded-3xl overflow-hidden">
+        <div class="px-6 pt-6 pb-4 flex items-start justify-between gap-3 flex-wrap">
+            <div class="flex items-center gap-3">
+                <div class="upload-badge"><i data-lucide="moon" class="w-5 h-5"></i></div>
+                <div>
+                    <h2 class="text-base font-extrabold text-white leading-tight">Upload File</h2>
+                    <p class="text-xs text-indigo-200/70">Tampilan elegan dengan warna gelap dan efek modern.</p>
+                </div>
+            </div>
+            <span class="upload-tag">MODERN • ELEGANT • BOLD</span>
         </div>
-        <div class="px-5 pb-5">
+        <div class="px-6 pb-6">
             <form id="upload-form" enctype="multipart/form-data">
-                <div id="drop-zone" class="drop-zone border-2 border-dashed border-gray-200/80 rounded-2xl py-10 text-center cursor-pointer">
+              <div class="grid md:grid-cols-[1fr_190px] gap-4">
+                <div id="drop-zone" class="drop-zone upload-drop text-center cursor-pointer">
                     <div class="empty-float mb-3">
-                        <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-br from-brand-50 to-purple-50 flex items-center justify-center border border-brand-100/50">
-                            <i data-lucide="upload" class="w-6 h-6 text-brand-400"></i>
+                        <div class="upload-cloud-icon">
+                            <i data-lucide="upload-cloud" class="w-9 h-9"></i>
                         </div>
                     </div>
-                    <p class="text-gray-500 text-sm font-medium mb-1">Seret & lepas file ke sini</p>
-                    <p class="text-gray-400 text-xs">atau <span class="text-brand-500 font-semibold hover:underline">klik untuk memilih</span></p>
-                    <div class="mt-3 flex items-center justify-center gap-3">
-                        <span class="inline-flex items-center gap-1 text-[10px] font-semibold text-gray-300 uppercase tracking-wider">
-                            <i data-lucide="shield-check" class="w-3 h-3"></i> Maks 50 MB
-                        </span>
-                    </div>
+                    <p class="text-white text-base font-bold mb-1">Drag &amp; Drop File di Sini</p>
+                    <p class="text-indigo-200/70 text-xs">atau klik untuk memilih file</p>
+                    <p class="text-indigo-200/40 text-[11px] mt-1">PDF, JPG, PNG, DOC, DOCX (Maks. 50MB)</p>
+                    <span class="upload-pick-btn"><i data-lucide="folder-open" class="w-4 h-4"></i> Pilih File</span>
                     <input type="file" id="file-input" name="file" class="hidden">
                 </div>
+                <aside class="upload-supported">
+                    <p class="text-[11px] font-bold text-indigo-100/90 mb-2.5">File yang Didukung</p>
+                    <ul class="space-y-2 text-xs text-indigo-100/80">
+                        <li><span class="ft ft-pdf">PDF</span> PDF</li>
+                        <li><span class="ft ft-img">IMG</span> Gambar (JPG, PNG)</li>
+                        <li><span class="ft ft-doc">DOC</span> Dokumen (DOC, DOCX)</li>
+                        <li><span class="ft ft-vid">VID</span> Video (MP4, MOV)</li>
+                        <li><span class="ft ft-zip">ZIP</span> Zip (ZIP, RAR)</li>
+                    </ul>
+                </aside>
+              </div>
 
                 <div id="file-preview" class="hidden mt-3 flex items-center justify-between bg-brand-50/60 border border-brand-100/50 rounded-xl px-4 py-3">
                     <div class="flex items-center gap-3 min-w-0">

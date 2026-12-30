@@ -47,3 +47,56 @@ input:focus,select:focus,textarea:focus{border-color:var(--brand) !important;box
   .stat-card{border-radius:1.15rem !important}
   body{background-attachment:scroll}
 }
+
+/* ===== Upload — Dark Modern (referensi File Upload UI Styles) ===== */
+.upload-panel{
+  background:
+    radial-gradient(600px 300px at 85% -20%, rgba(99,102,241,.45), transparent 60%),
+    radial-gradient(500px 320px at -10% 110%, rgba(59,130,246,.35), transparent 60%),
+    linear-gradient(155deg,#0a1030 0%,#0d1440 55%,#0a0f2e 100%);
+  border:1px solid rgba(129,140,248,.35);
+  box-shadow:0 30px 70px -28px rgba(10,16,48,.75), inset 0 1px 0 rgba(255,255,255,.08);
+}
+.upload-badge{
+  width:42px;height:42px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;flex-shrink:0;
+  background:linear-gradient(135deg,#3b82f6,#8b5cf6);box-shadow:0 10px 24px -8px rgba(99,102,241,.8);
+}
+.upload-tag{
+  font-size:10px;font-weight:800;letter-spacing:.14em;color:#c7d2fe;
+  border:1px solid rgba(129,140,248,.5);border-radius:999px;padding:6px 12px;background:rgba(99,102,241,.14);
+}
+.upload-drop{
+  border:1.5px dashed rgba(129,140,248,.55) !important;border-radius:1.4rem !important;
+  background:linear-gradient(160deg,rgba(49,46,129,.55),rgba(30,27,75,.35));
+  padding:2.4rem 1.5rem;transition:all .25s ease;
+}
+.upload-drop:hover,.upload-drop.dragover{
+  border-color:#818cf8 !important;background:linear-gradient(160deg,rgba(67,56,202,.65),rgba(49,46,129,.45));
+  box-shadow:0 0 0 5px rgba(99,102,241,.22),0 24px 50px -20px rgba(79,70,229,.7) !important;transform:translateY(-2px);
+}
+.upload-cloud-icon{
+  width:76px;height:76px;margin:0 auto;border-radius:24px;display:flex;align-items:center;justify-content:center;color:#a5b4fc;
+  background:radial-gradient(circle at 50% 35%,rgba(99,102,241,.5),rgba(49,46,129,.25));
+  border:1px solid rgba(129,140,248,.45);box-shadow:0 18px 36px -14px rgba(79,70,229,.8), inset 0 1px 0 rgba(255,255,255,.15);
+}
+.upload-pick-btn{
+  display:inline-flex;align-items:center;gap:8px;margin-top:18px;color:#fff;font-weight:800;font-size:14px;
+  padding:12px 34px;border-radius:999px;background:linear-gradient(90deg,#2563eb,#7c3aed);
+  box-shadow:0 14px 30px -10px rgba(99,102,241,.85);transition:transform .2s,box-shadow .2s;
+}
+.upload-drop:hover .upload-pick-btn{transform:translateY(-2px);box-shadow:0 20px 38px -12px rgba(124,58,237,.9)}
+.upload-supported{
+  border:1px solid rgba(129,140,248,.3);border-radius:1.2rem;padding:16px;
+  background:rgba(15,23,64,.55);backdrop-filter:blur(10px);
+}
+.upload-supported li{display:flex;align-items:center;gap:9px}
+.ft{font-size:8.5px;font-weight:900;letter-spacing:.05em;color:#fff;border-radius:7px;padding:4px 5px;min-width:30px;text-align:center}
+.ft-pdf{background:linear-gradient(135deg,#ef4444,#dc2626)}
+.ft-img{background:linear-gradient(135deg,#38bdf8,#2563eb)}
+.ft-doc{background:linear-gradient(135deg,#60a5fa,#1d4ed8)}
+.ft-vid{background:linear-gradient(135deg,#c084fc,#7c3aed)}
+.ft-zip{background:linear-gradient(135deg,#fbbf24,#d97706)}
+.upload-panel #file-preview{background:rgba(30,41,99,.75) !important;border-color:rgba(129,140,248,.4) !important}
+.upload-panel #file-preview-name{color:#e0e7ff !important}
+.upload-panel #upload-btn{border-radius:999px !important;padding-top:.9rem;padding-bottom:.9rem}
+@media (max-width:767px){.upload-supported{display:none}.upload-drop{padding:2rem 1rem}}
