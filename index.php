@@ -131,6 +131,8 @@ $username = htmlspecialchars($_SESSION['username']);
         .file-row { animation: fadeSlideUp .3s ease backwards; }
         @keyframes fadeSlideUp { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
     </style>
+    <link rel="stylesheet" href="assets/premium.css">
+    <meta name="theme-color" content="#6366f1">
 </head>
 <body class="bg-mesh min-h-screen antialiased">
 

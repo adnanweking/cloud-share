@@ -92,6 +92,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .fade-success { animation: fadeIn .3s ease; }
         @keyframes fadeIn { from{opacity:0;transform:translateY(-4px)} to{opacity:1;transform:translateY(0)} }
     </style>
+    <link rel="stylesheet" href="assets/premium.css">
+    <meta name="theme-color" content="#6366f1">
 </head>
 <body class="bg-mesh min-h-screen flex items-center justify-center p-4 antialiased">
 

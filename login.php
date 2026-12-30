@@ -87,6 +87,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .shake { animation: shake .4s ease; }
         @keyframes shake { 10%,90%{transform:translateX(-1px)} 20%,80%{transform:translateX(2px)} 30%,50%,70%{transform:translateX(-3px)} 40%,60%{transform:translateX(3px)} }
     </style>
+    <link rel="stylesheet" href="assets/premium.css">
+    <meta name="theme-color" content="#6366f1">
 </head>
 <body class="bg-mesh min-h-screen flex items-center justify-center p-4 antialiased">
 
