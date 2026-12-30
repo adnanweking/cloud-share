@@ -12,8 +12,7 @@ $username = htmlspecialchars($_SESSION['username']);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CloudShare - Local File Manager</title>
-    <link rel="icon" type="image/png" href="assets/logo.png">
-    <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -141,7 +140,7 @@ $username = htmlspecialchars($_SESSION['username']);
 <nav class="glass-strong sticky top-0 z-40 border-b border-white/60">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex items-center justify-between">
         <div class="flex items-center gap-3">
-            <img src="assets/logo.png" alt="CloudShare" class="h-9 w-auto">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="CloudShare" class="cs-logo h-9 w-auto">
             <div>
                 <p class="text-[10px] text-gray-400 font-medium tracking-wide">LOCAL FILE MANAGER</p>
             </div>

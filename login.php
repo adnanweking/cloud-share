@@ -39,8 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - CloudShare</title>
-    <link rel="icon" type="image/png" href="assets/logo.png">
-    <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
@@ -103,7 +102,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <div class="relative w-full max-w-md">
         <!-- Logo -->
         <div class="text-center mb-8">
-            <img src="assets/logo.png" alt="CloudShare" class="float-anim mx-auto mb-2 w-72 max-w-full h-auto">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="CloudShare" class="cs-logo float-anim mx-auto mb-2 w-72 max-w-full h-auto">
             <p class="text-sm text-gray-400 mt-1 font-medium">Masuk ke akun Anda</p>
         </div>
 
