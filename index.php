@@ -134,7 +134,7 @@ $username = htmlspecialchars($_SESSION['username']);
     <link rel="stylesheet" href="assets/premium.css">
     <meta name="theme-color" content="#6366f1">
 </head>
-<body class="bg-mesh min-h-screen antialiased">
+<body class="dash-page bg-mesh min-h-screen antialiased">
 
 <!-- NAVBAR -->
 <nav class="glass-strong sticky top-0 z-40 border-b border-white/60">
@@ -152,6 +152,7 @@ $username = htmlspecialchars($_SESSION['username']);
                 </div>
                 <span class="text-xs font-semibold text-gray-600 hidden sm:block"><?= $username ?></span>
             </div>
+            <button type="button" id="theme-toggle" aria-label="Ganti mode gelap/terang" title="Mode gelap/terang" style="position:static;width:38px;height:38px;font-size:16px">🌙</button>
             <a href="logout.php" class="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-red-400 hover:text-red-600 hover:bg-red-50 rounded-full transition-all border border-transparent hover:border-red-100">
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/></svg>
                 <span class="hidden sm:block">Logout</span>
@@ -644,5 +645,11 @@ loadStats();
 loadFiles();
 </script>
 
+<script>
+(function(){var t=localStorage.getItem('cs-theme');if(t==='light')document.documentElement.classList.add('light');
+var b=document.getElementById('theme-toggle');
+function icon(){b.textContent=document.documentElement.classList.contains('light')?'☀️':'🌙';}
+icon();b.addEventListener('click',function(){var l=document.documentElement.classList.toggle('light');localStorage.setItem('cs-theme',l?'light':'dark');icon();});})();
+</script>
 </body>
 </html>
